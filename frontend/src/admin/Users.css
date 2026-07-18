@@ -1,0 +1,29 @@
+table{
+    width:100%;
+
+    margin-top:30px;
+
+    background:white;
+
+    border-collapse:collapse;
+}
+
+th,
+td{
+    padding:20px;
+
+    border:1px solid #ddd;
+}
+
+.delete-btn{
+
+    border:none;
+
+    background:red;
+
+    color:white;
+
+    padding:10px 15px;
+
+    border-radius:8px;
+}

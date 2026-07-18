@@ -1,0 +1,19 @@
+.profile-container{
+
+    width:90%;
+
+    margin:50px auto;
+
+}
+
+.profile-card{
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+}

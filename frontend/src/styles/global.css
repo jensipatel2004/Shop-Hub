@@ -1,0 +1,39 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Arial, Helvetica, sans-serif;
+  background:#f4f6f9;
+}
+
+a{
+  text-decoration:none;
+}
+
+ul{
+  list-style:none;
+}
+
+button{
+  cursor:pointer;
+}
+
+.container{
+  width:90%;
+  margin:auto;
+}
+
+.page{
+  min-height:100vh;
+  padding:30px 0;
+}
+
+.card{
+  background:white;
+  border-radius:10px;
+  padding:20px;
+  box-shadow:0 2px 10px rgba(0,0,0,.1);
+}

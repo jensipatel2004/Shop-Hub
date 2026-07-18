@@ -1,0 +1,133 @@
+
+.success-page{
+
+    width:100%;
+
+    min-height:100vh;
+
+    background:#f3f4f6;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.success-card{
+
+    width:500px;
+
+    background:white;
+
+    padding:50px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+
+}
+
+.success-icon{
+
+    width:90px;
+
+    height:90px;
+
+    margin:auto;
+
+    background:#22c55e;
+
+    color:white;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:45px;
+
+    margin-bottom:25px;
+
+}
+
+.success-card h1{
+
+    color:#16a34a;
+
+    margin-bottom:20px;
+
+}
+
+.success-card h2{
+
+    color:#475569;
+
+    margin-bottom:15px;
+
+}
+
+.success-card p{
+
+    color:#64748b;
+
+    margin-bottom:30px;
+
+}
+
+.success-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+}
+
+.order-btn{
+
+    background:#2563eb;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:15px 25px;
+
+    border-radius:10px;
+
+}
+
+.order-btn:hover{
+
+    background:#1d4ed8;
+
+}
+
+.home-btn{
+
+    background:#16a34a;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:15px 25px;
+
+    border-radius:10px;
+
+}
+
+.home-btn:hover{
+
+    background:#15803d;
+
+}
+
